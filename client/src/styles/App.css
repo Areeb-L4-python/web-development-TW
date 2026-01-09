@@ -1,0 +1,16 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app__main {
+  flex-grow: 1;
+  padding-top: 60px; 
+}
+
+.profile-page {
+  padding: 40px;
+  text-align: center;
+  font-size: 1.5rem;
+}

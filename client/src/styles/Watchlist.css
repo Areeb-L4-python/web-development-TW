@@ -1,0 +1,97 @@
+.watchlist-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.watchlist-container h1 {
+  color: #fff;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.watchlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+.watchlist-item {
+  background: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.watchlist-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.watchlist-poster {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.watchlist-item h3 {
+  color: #fff;
+  padding: 1rem;
+  margin: 0;
+  font-size: 1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.remove-btn {
+  width: 100%;
+  padding: 0.5rem;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 0  0 6px 6px;
+  transition: background-color 0.2s;
+}
+
+.remove-btn:hover {
+  background-color: #f40612;
+}
+
+.empty-watchlist {
+  text-align: center;
+  padding: 4rem 0;
+  color: #fff;
+}
+
+.browse-movies {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  background-color: #e50914;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.browse-movies:hover {
+  background-color: #f40612;
+}
+
+.loading {
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
+
+.movie-rating span{
+  color: #fff;
+  display: none;
+}

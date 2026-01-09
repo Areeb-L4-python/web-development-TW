@@ -1,0 +1,30 @@
+.movie-row {
+  margin-bottom: 3rem;
+}
+
+.movie-row__title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  transition: color 0.3s ease;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.movie-row__title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #e50914, #f5c518);
+  border-radius: 2px;
+}
+
+.movie-row__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}

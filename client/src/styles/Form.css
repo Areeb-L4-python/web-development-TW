@@ -1,0 +1,113 @@
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+.form {
+  width: 100%;
+  max-width: 400px;
+  align-self: center;
+  padding: 2.5rem;
+  border-radius: 12px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.light .form {
+  background-color: var(--card-bg-light);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.dark .form {
+  background-color: var(--card-bg-dark);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.form__title {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--primary-color);
+}
+
+.form__group {
+  margin-bottom: 1.5rem;
+}
+
+.form__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form__input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1px solid;
+  transition: border-color 0.3s, background-color 0.3s;
+  font-size: 1rem;
+}
+
+.light .form__input {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+  color: var(--text-light);
+}
+
+.dark .form__input {
+  background-color: #334155;
+  border-color: #475569;
+  color: var(--text-dark);
+}
+
+.form__input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.form__button {
+  display: block;
+  width: 60%;
+  margin: 0 auto;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.form__button:hover {
+  background-color: #c40812;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form__error {
+  color: #ef4444;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.form__switch-text {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.form__switch-link {
+  color: var(--primary-color);
+  font-weight: 500;
+  text-decoration: none;
+  transition: text-decoration 0.3s;
+}
+
+.form__switch-link:hover {
+  text-decoration: underline;
+}

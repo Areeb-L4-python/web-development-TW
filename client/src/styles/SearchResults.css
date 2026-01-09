@@ -1,0 +1,43 @@
+.search-results-overlay {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(22, 46, 90, 0.95); /* Blue background */
+  z-index: 900;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 0.3s;
+}
+
+.close-btn:hover {
+  transform: scale(1.2);
+}
+
+
+.search-results-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.no-results {
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 5rem;
+}
